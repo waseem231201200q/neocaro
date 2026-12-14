@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NéoCaro</title>
+<meta name="claude:search" content="Site de vente de NéoCaro, une poudre fonctionnelle issue de l'extrait aqueux des graines de caroube, présentée comme ingrédient 3-en-1 (texture, conservation, apport nutritionnel) pour l'industrie agroalimentaire. On y lit les fonctions, les résultats de laboratoire, le procédé, les formats et prix, puis on prépare une commande ou une demande d'échantillon. Style éditorial brun caroube, vert olive et or, typographie condensée, comme la boutique d'un ingrédient alimentaire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf8,#1a0f08);--ink:light-dark(#24150b,#f3e9da);--mute:light-dark(#6b5544,#c2ad95);--carob:#3a1f0f;--carob2:#58321b;--olive:#5d7a2e;--olive2:light-dark(#e9eedb,#26301a);--gold:#d6a53c;--line:light-dark(#e6d9c6,#3b2a1c);--card:light-dark(#fff,#24170e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",sans-serif;font-stretch:78%;font-weight:850;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,54px)}h3{font-size:22px;font-stretch:85%}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,104px) 0}
+.k{font-size:14px;font-weight:600;color:var(--olive);margin:0 0 12px}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;font:700 16px Archivo,sans-serif;font-stretch:90%;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+.btn.f{background:var(--gold);border-color:var(--gold);color:#24150b}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--carob);color:#f3e9da;border-bottom:1px solid #ffffff1f}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:900 22px Archivo,sans-serif;font-stretch:80%}
+.brand img{width:40px;height:40px;object-fit:cover;border-radius:50%;background:#fbf4e6}
+.nl{display:flex;gap:22px;margin-left:auto;font-size:15px}.nl a{text-decoration:none;opacity:.85}.nl a:hover{opacity:1;color:var(--gold)}
+nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:860px){.nl{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="img/logo.jpg" alt="Logo NéoCaro">NéoCaro</a>
+  <div class="nl"><a href="#fonctions">Fonctions</a><a href="#labo">Résultats</a><a href="#procede">Procédé</a><a href="#formats">Formats</a><a href="#equipe">Équipe</a></div>
+  <a class="btn f" href="#commande">Commander</a>
+</div></nav>
+
+<style>
+.hero{background:var(--carob);color:#f6ecdd;padding:0;position:relative}
+.hero .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(88vh,760px)}
+.hero .t{padding:clamp(40px,6vw,88px) clamp(16px,4vw,56px) clamp(40px,5vw,64px) max(clamp(16px,4vw,40px),calc((100vw - 1240px)/2 + 40px));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(44px,7vw,92px);font-stretch:75%;text-transform:none;color:#fff}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:19px;color:#e7d6bf;max-width:46ch;margin:22px 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ph{position:relative;background:url(img/hero.jpg) center/cover;min-height:340px}
+.hero .ph span{position:absolute;left:0;bottom:0;background:var(--gold);color:#24150b;font:800 15px Archivo,sans-serif;font-stretch:85%;padding:12px 18px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff26}
+.facts div{padding:22px clamp(16px,2vw,28px);border-right:1px solid #ffffff26}.facts div:last-child{border:0}
+.facts b{display:block;font:900 clamp(30px,3.6vw,44px)/1 Archivo,sans-serif;font-stretch:75%;color:var(--gold)}
+.facts small{font-size:14px;color:#d8c4aa}
+@media(max-width:860px){.hero .g{grid-template-columns:1fr}.hero .ph{min-height:300px;order:-1}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid #ffffff26}}
+</style>
+<header class="hero" id="top">
+  <div class="g">
+    <div class="t">
+      <h1>La graine de caroube devient un ingrédient <em style="white-space:nowrap">3-en-1</em>.</h1>
+      <p>NéoCaro est une poudre fonctionnelle 100 % d'origine végétale, obtenue par extraction aqueuse des graines de caroube algériennes, sans solvant organique. Elle vise à remplacer en partie les additifs conventionnels de texture et de conservation, tout en enrichissant vos produits.</p>
+      <div class="cta"><a class="btn f" href="#formats">Formats et prix</a><a class="btn" href="#commande">Demander un échantillon</a></div>
+    </div>
+    <div class="ph" role="img" aria-label="Sachet NéoCaro, bol de poudre et gousses de caroube"><span>Ceratonia siliqua L. · récolte locale</span></div>
+  </div>
+  <div class="wrap facts" style="max-width:none;padding:0">
+    <div><b>3 fonctions</b><small>texture · conservation · nutrition</small></div>
+    <div><b>0 solvant</b><small>organique dans le procédé</small></div>
+    <div><b>64 %</b><small>d'inhibition DPPH (extrait aqueux)</small></div>
+    <div><b>23 mm</b><small>zone d'inhibition sur S. aureus</small></div>
+  </div>
+</header>
+
+<style>
+.fn{background:var(--olive);color:#fff}
+.fn .h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:44px}
+.fn .k{color:#e8f0cf}.fn .lead{color:#eaf0dc}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid #fff}
+.tri article{padding:28px 26px 8px 0;border-right:1px solid #ffffff55;margin-right:26px}.tri article:last-child{border:0;margin:0}
+.tri .n{font:900 64px/1 Archivo,sans-serif;font-stretch:70%;color:var(--gold)}
+.tri h3{margin:14px 0 8px;font-size:26px}
+.tri p{margin:0 0 10px;color:#eef3e2}
+.tri .m{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tri .m span{font-size:13px;border:1px solid #ffffff80;padding:3px 9px}
+@media(max-width:860px){.fn .h,.tri{grid-template-columns:1fr}.tri article{border-right:0;border-bottom:1px solid #ffffff55;margin:0;padding:24px 0}}
+</style>
+<section class="fn" id="fonctions"><div class="wrap">
+  <div class="h">
+    <div><p class="k">Un seul ingrédient au lieu de trois</p><h2>Ce que fait la poudre dans votre recette</h2></div>
+    <p class="lead">Les additifs classiques ne remplissent qu'un rôle technologique. NéoCaro réunit dans une même matrice les biomolécules hydrosolubles de la graine : chacune apporte une fonction.</p>
+  </div>
+  <div class="tri">
+    <article><div class="n">1</div><h3>Texture</h3><p>Pouvoir épaississant, stabilisant et émulsifiant pour vos émulsions, sauces et produits laitiers.</p><div class="m"><span>galactomannanes</span><span>saponines</span><span>protéines</span></div></article>
+    <article><div class="n">2</div><h3>Conservation naturelle</h3><p>Activités antioxydante et antimicrobienne qui protègent la matrice contre l'oxydation et l'altération microbienne.</p><div class="m"><span>polyphénols</span><span>flavonoïdes</span><span>tanins catéchiques</span></div></article>
+    <article><div class="n">3</div><h3>Apport nutritionnel</h3><p>Là où un additif n'apporte rien, NéoCaro ajoute protéines végétales, fibres solubles et minéraux.</p><div class="m"><span>protéines</span><span>fibres solubles</span><span>calcium, magnésium</span></div></article>
+  </div>
+</div></section>
+
+<style>
+.why .g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.why figure{margin:0;position:relative}
+.why figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.why figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.why ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}
+.why li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:16px 0;border-top:1px solid var(--line)}
+.why li b{font:900 30px/1 Archivo,sans-serif;font-stretch:72%;color:var(--olive)}
+@media(max-width:860px){.why .g{grid-template-columns:1fr}}
+</style>
+<section class="why"><div class="wrap g">
+  <figure><img src="img/gousses.jpg" alt="Gousses et graines de caroube" loading="lazy"><figcaption>La graine représente environ 10 % du poids de la gousse : un sous-produit longtemps sous-valorisé.</figcaption></figure>
+  <div>
+    <p class="k">Pourquoi NéoCaro</p>
+    <h2>Moins d'additifs, plus de ressource locale</h2>
+    <ul>
+      <li><b>Clean</b><span>Les consommateurs et les industriels recherchent des ingrédients naturels à étiquetage simple, sans liste d'additifs de synthèse.</span></li>
+      <li><b>Local</b><span>L'Algérie est le 9<sup>e</sup> producteur mondial de caroube, alors que le secteur agroalimentaire dépend d'ingrédients importés.</span></li>
+      <li><b>Prouvé</b><span>Chaque allégation repose sur des données de laboratoire, et chaque lot est livré avec fiche technique et certificat d'analyse.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.cmp{background:var(--olive2)}
+.cmp h2{margin-bottom:28px}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:800 14px Archivo,sans-serif;font-stretch:90%;background:var(--carob);color:#f3e9da}
+tr.us td{background:light-dark(#fbf1d8,#3a2a12);font-weight:600}
+.yes{color:var(--olive);font-weight:700}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:9em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section class="cmp"><div class="wrap">
+  <p class="k">Comparatif</p>
+  <h2>NéoCaro face aux solutions existantes</h2>
+  <table class="stack">
+    <thead><tr><th>Solution</th><th>Texture</th><th>Conservation</th><th>Apport nutritionnel</th><th>Naturel et local</th></tr></thead>
+    <tbody>
+      <tr><td><b>Additifs conventionnels</b> (E202, E321…)</td><td>Selon l'additif</td><td>Selon l'additif</td><td>Non</td><td>Souvent de synthèse, souvent importés</td></tr>
+      <tr><td><b>Gomme de caroube</b> (E410)</td><td>Oui, épaississant</td><td>Non</td><td>Limité (fibres solubles)</td><td>Origine végétale</td></tr>
+      <tr><td><b>Extraits phénoliques</b> de caroube</td><td>Non</td><td>Oui, antioxydant</td><td>Non</td><td>Usage ciblé</td></tr>
+      <tr class="us"><td><b>NéoCaro</b></td><td class="yes">Galactomannanes</td><td class="yes">Antioxydant + antimicrobien</td><td class="yes">Protéines, fibres, minéraux</td><td class="yes">Végétal, procédé aqueux, ressource locale</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<style>
+.lab{background:var(--carob);color:#f3e9da}
+.lab .k{color:var(--gold)}.lab .lead{color:#d8c4aa}
+.lab .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);margin-top:40px}
+.big{border:1px solid #ffffff2e;padding:28px}
+.big .v{font:900 clamp(80px,12vw,140px)/.9 Archivo,sans-serif;font-stretch:70%;color:var(--gold)}
+.big .ring{height:14px;background:#ffffff1f;margin:20px 0 10px}.big .ring i{display:block;height:100%;width:64%;background:var(--gold)}
+.bars{border:1px solid #ffffff2e;padding:28px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.2em;gap:14px;align-items:center;margin:18px 0}
+.bar em{font-size:15px}.bar div{height:34px;background:#ffffff14}.bar div i{display:block;height:100%;background:var(--olive)}
+.bar b{white-space:nowrap;font:900 26px Archivo,sans-serif;font-stretch:75%;color:#fff}
+.lab .sc{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.lab .sc span{border:1px solid var(--gold);color:#f3dfb4;padding:6px 12px;font-size:14px}
+.lab small{display:block;color:#bba48a;font-size:13px;margin-top:18px}
+@media(max-width:860px){.lab .g{grid-template-columns:1fr}.bar{grid-template-columns:minmax(0,1fr) 5.2em}.bar em{grid-column:1/-1;margin-bottom:-10px}}
+</style>
+<section class="lab" id="labo"><div class="wrap">
+  <p class="k">Résultats de laboratoire</p>
+  <h2>Ce que montrent nos premiers essais</h2>
+  <p class="lead">Travaux réalisés au Département de Biochimie de l'Université Badji Mokhtar – Annaba, sur l'extrait aqueux des graines puis reproduits sur la poudre séchée.</p>
+  <div class="g">
+    <div class="big"><h3>Activité antioxydante</h3><div class="v" style="margin-top:14px">64 %</div><div class="ring"><i></i></div><p style="margin:0">d'inhibition du radical libre DPPH par l'extrait aqueux brut : un potentiel protecteur contre l'oxydation des aliments.</p></div>
+    <div class="bars"><h3>Activité antibactérienne</h3><p style="margin:6px 0 0;color:#d8c4aa">Zones d'inhibition, méthode des puits, 24 h à 37 °C, extrait concentré</p><div id="bars"></div></div>
+  </div>
+  <div class="sc"><span>Criblage : flavonoïdes</span><span>Tanins catéchiques</span><span>Saponines</span><span>Polyphénols totaux</span><span>Protéines</span><span>Sucres totaux</span><span>Comportement épaississant et émulsifiant</span></div>
+  <small>Résultats préliminaires in vitro. La poudre finale atomisée fera l'objet d'une caractérisation complète, d'essais de stabilité et d'une évaluation toxicologique avant commercialisation.</small>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.steps div{padding:22px 18px 22px 0;border-top:4px solid var(--olive);position:relative;margin-right:14px}
+.steps div:nth-child(even){border-color:var(--gold)}
+.steps b{display:block;font:850 20px/1.1 Archivo,sans-serif;font-stretch:82%;margin-bottom:8px}
+.steps span{font-size:15px;color:var(--mute)}
+.steps div::before{counter-increment:s;content:counter(s);font:900 46px/1 Archivo,sans-serif;font-stretch:70%;color:var(--line);display:block;margin-bottom:8px}
+.pr .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.pr .g{grid-template-columns:1fr}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="pr" id="procede"><div class="wrap">
+  <div class="g"><div><p class="k">Procédé</p><h2>De la gousse au sachet, en cinq étapes</h2></div><p class="lead">Une chaîne courte et propre : de l'eau, de la chaleur maîtrisée et un séchage par atomisation. Chaque étape a son point de contrôle.</p></div>
+  <div class="steps">
+    <div><b>Préparation des graines</b><span>Tri, nettoyage, séchage et broyage fin. Contrôle de l'origine, de l'aspect et de l'humidité.</span></div>
+    <div><b>Extraction aqueuse</b><span>Sans solvant organique. Température, durée et rapport solide/liquide consignés par lot.</span></div>
+    <div><b>Séparation</b><span>Filtration et centrifugation. Le marc solide est conservé pour une valorisation ultérieure.</span></div>
+    <div><b>Atomisation</b><span>Séchage par spray drying : une poudre fine et homogène, qui préserve les biomolécules.</span></div>
+    <div><b>Contrôle et conditionnement</b><span>Humidité, aw, solubilité, granulométrie, microbiologie. Sachets sous vide opaques, lot et dates.</span></div>
+  </div>
+</div></section>
+
+<style>
+.use{background:var(--olive2)}
+.use .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.use ul{list-style:none;padding:0;margin:24px 0 0;columns:2;column-gap:28px}
+.use li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600}
+.use li small{display:block;font-weight:400;color:var(--mute);font-size:14px}
+.use img{width:100%;max-width:520px;margin:auto}
+@media(max-width:860px){.use .g{grid-template-columns:1fr}.use ul{columns:1}}
+</style>
+<section class="use"><div class="wrap g">
+  <div>
+    <p class="k">Applications</p>
+    <h2>Pour quelles productions</h2>
+    <p class="lead">La poudre se disperse en phase aqueuse et s'intègre aux lignes existantes, sans modification lourde du procédé.</p>
+    <ul>
+      <li>Industries laitières<small>yaourts, desserts lactés</small></li>
+      <li>Sauces et condiments<small>émulsions, mayonnaises</small></li>
+      <li>Boulangerie, pâtisserie, biscuiterie<small>texture et tenue</small></li>
+      <li>Boissons et jus<small>stabilité, apport en fibres</small></li>
+      <li>Desserts, confiserie, glaces<small>marché secondaire</small></li>
+      <li>Produits sains et naturels<small>marques Clean Label</small></li>
+    </ul>
+  </div>
+  <img src="img/poudre.png" alt="Poudre NéoCaro, fiole d'extrait et gousses de caroube" loading="lazy">
+</div></section>
+
+<style>
+.fmt .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:40px;border:2px solid var(--ink)}
+.fmt article{padding:28px;border-right:2px solid var(--ink);display:flex;flex-direction:column;gap:12px;background:var(--card)}
+.fmt article:last-child{border-right:0}
+.fmt .tag{align-self:flex-start;font:800 13px Archivo,sans-serif;font-stretch:90%;background:var(--carob);color:#f3e9da;padding:5px 10px}
+.fmt article.main .tag{background:var(--gold);color:#24150b}
+.fmt .pic{height:190px;display:grid;place-items:center;background:var(--olive2);margin:0 -28px}
+.fmt .pic img{max-height:170px;width:auto}
+.price{font:900 46px/1 Archivo,sans-serif;font-stretch:72%}.price small{font:500 15px "Instrument Sans",sans-serif;color:var(--mute)}
+.fmt ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.fmt .btn{margin-top:auto}
+.fmt article.main{background:var(--carob);color:#f3e9da}.fmt article.main ul,.fmt article.main .price small{color:#d8c4aa}
+@media(max-width:860px){.fmt .g{grid-template-columns:1fr}.fmt article{border-right:0;border-bottom:2px solid var(--ink)}.fmt article:last-child{border-bottom:0}}
+</style>
+<section class="fmt" id="formats"><div class="wrap">
+  <p class="k">Formats et prix</p>
+  <h2>Choisissez votre format</h2>
+  <p class="lead">Vente directe aux industriels et via des distributeurs d'ingrédients, avec livraison nationale.</p>
+  <div class="g">
+    <article class="main">
+      <span class="tag">Industriels · B2B</span>
+      <div class="pic" style="background:#4a2814"><img src="img/pouch.png" alt="Sac NéoCaro sous vide"></div>
+      <h3>Sac sous vide 1 kg</h3>
+      <div class="price">3 500 DZD <small>/ kg HT</small></div>
+      <ul><li>Fiche technique et certificat d'analyse par lot</li><li>Remises dégressives selon les volumes</li><li>Emballage barrière humidité et oxygène</li></ul>
+      <button class="btn f" type="button" data-add="kg">Ajouter à la commande</button>
+    </article>
+    <article>
+      <span class="tag">Grand public · B2C</span>
+      <div class="pic"><img src="img/packaging.jpg" alt="Sachet stand-up NéoCaro 50 g"></div>
+      <h3>Sachet stand-up 50 g</h3>
+      <div class="price">350 DZD <small>/ sachet</small></div>
+      <ul><li>Notice de dosage pour vos recettes</li><li>Magasins de produits naturels et vente en ligne</li><li>Disponible après validation de l'innocuité et de l'étiquetage</li></ul>
+      <button class="btn" type="button" data-add="sachet">Réserver</button>
+    </article>
+    <article>
+      <span class="tag">Essai R&amp;D</span>
+      <div class="pic"><img src="img/sachet.jpg" alt="Sachet NéoCaro et poudre" style="max-height:190px;width:100%;object-fit:cover"></div>
+      <h3>Échantillon d'essai</h3>
+      <div class="price">Gratuit <small>pour les industriels</small></div>
+      <ul><li>Pour tester la poudre dans vos formulations</li><li>Accompagnement au dosage par l'équipe</li><li>Conditions préférentielles pour les premiers partenaires pilotes</li></ul>
+      <button class="btn" type="button" data-add="ech">Demander un échantillon</button>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.order{background:var(--carob);color:#f3e9da}
+.order .k{color:var(--gold)}
+.order .g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,48px);margin-top:36px;align-items:start}
+form{background:var(--bg);color:var(--ink);padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px "Instrument Sans",sans-serif;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:0}
+textarea{min-height:96px;resize:vertical}
+.full{grid-column:1/-1}
+.qty{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.qty .ctl{display:flex;align-items:center}
+.qty button{width:44px;height:44px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 20px Archivo,sans-serif;cursor:pointer}
+.qty output{width:52px;text-align:center;font:800 18px Archivo,sans-serif}
+.err{color:#b3261e;font-size:13px;min-height:1em;font-weight:500}
+.sum{border:1px solid #ffffff33;padding:26px;position:sticky;top:84px}
+.sum .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff22}
+.sum .tot{font:900 40px/1 Archivo,sans-serif;font-stretch:72%;color:var(--gold);margin:16px 0 4px}
+.sum small{color:#c9b39a;font-size:13px;display:block}
+.done{display:none;grid-column:1/-1;background:var(--olive2);padding:18px;border-left:0}
+.done.on{display:block}
+.done pre{white-space:pre-wrap;font:14px/1.5 ui-monospace,monospace;background:var(--card);padding:12px;max-height:220px;overflow:auto}
+@media(max-width:860px){.order .g{grid-template-columns:1fr}.sum{position:static}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+</style>
+<section class="order" id="commande"><div class="wrap">
+  <p class="k">Commande et devis</p>
+  <h2>Préparez votre commande</h2>
+  <div class="g">
+    <form id="form" novalidate>
+      <div class="full">
+        <div class="qty"><span><b>Sac sous vide 1 kg</b><br><small style="color:var(--mute)">3 500 DZD HT / kg</small></span><span class="ctl"><button type="button" data-d="kg" data-s="-1" aria-label="Retirer un sac">−</button><output id="q-kg">0</output><button type="button" data-d="kg" data-s="1" aria-label="Ajouter un sac">+</button></span></div>
+        <div class="qty"><span><b>Sachet stand-up 50 g</b><br><small style="color:var(--mute)">350 DZD · réservation</small></span><span class="ctl"><button type="button" data-d="sachet" data-s="-1" aria-label="Retirer un sachet">−</button><output id="q-sachet">0</output><button type="button" data-d="sachet" data-s="1" aria-label="Ajouter un sachet">+</button></span></div>
+        <div class="qty"><span><b>Échantillon d'essai</b><br><small style="color:var(--mute)">gratuit, industriels</small></span><span class="ctl"><button type="button" data-d="ech" data-s="-1" aria-label="Retirer l'échantillon">−</button><output id="q-ech">0</output><button type="button" data-d="ech" data-s="1" aria-label="Ajouter l'échantillon">+</button></span></div>
+      </div>
+      <label>Nom et prénom<input id="f-nom" autocomplete="name"><span class="err" id="e-nom"></span></label>
+      <label>Entreprise<input id="f-ent" autocomplete="organization"></label>
+      <label>E-mail<input id="f-mail" type="email" autocomplete="email"><span class="err" id="e-mail"></span></label>
+      <label>Téléphone<input id="f-tel" type="tel" autocomplete="tel"><span class="err" id="e-tel"></span></label>
+      <label>Activité<select id="f-type"><option>Industrie laitière</option><option>Sauces et condiments</option><option>Boulangerie, pâtisserie, biscuiterie</option><option>Boissons et jus</option><option>Distributeur d'ingrédients</option><option>Magasin de produits naturels</option><option>Particulier</option><option>Autre</option></select></label>
+      <label>Wilaya de livraison<input id="f-wil" placeholder="Annaba"></label>
+      <label class="full">Message<textarea id="f-msg" placeholder="Produit visé, dosage recherché, volumes mensuels…"></textarea></label>
+      <span class="err full" id="e-cart"></span>
+      <button class="btn f full" type="submit">Valider la demande</button>
+      <div class="done" id="done" role="status"><b>Votre demande est prête.</b><p style="margin:6px 0 10px">Récapitulatif à transmettre à l'équipe NéoCaro :</p><pre id="recap"></pre><button class="btn" type="button" id="copy">Copier le récapitulatif</button> <span id="cmsg" style="font-size:14px"></span></div>
+    </form>
+    <aside class="sum">
+      <h3>Récapitulatif</h3>
+      <div id="lines"></div>
+      <div class="tot" id="tot">0 DZD</div>
+      <small>Total HT indicatif. Remises dégressives sur volume appliquées au devis ; livraison chiffrée selon la wilaya.</small>
+      <small style="margin-top:12px">Site de démonstration : aucune demande n'est envoyée depuis cette page.</small>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.team .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px;border-top:2px solid var(--ink)}
+.team article{padding:24px 24px 24px 0;margin-right:24px;border-right:1px solid var(--line)}.team article:last-child{border:0;margin:0}
+.team .r{font-size:14px;color:var(--olive);font-weight:600}
+.team h3{margin:8px 0}
+.team p{margin:0;color:var(--mute)}
+@media(max-width:860px){.team .g{grid-template-columns:1fr}.team article{border-right:0;border-bottom:1px solid var(--line);margin:0;padding:20px 0}}
+</style>
+<section class="team" id="equipe"><div class="wrap">
+  <p class="k">Équipe</p>
+  <h2>Né au Département de Biochimie de l'UBMA</h2>
+  <p class="lead">Projet du dispositif « Un diplôme – Une startup » (Arrêté Ministériel n° 1275).</p>
+  <div class="g">
+    <article><span class="r">Fondatrice</span><h3>Menadjelia Rayane</h3><p>Étudiante en Master 2 Biochimie appliquée. Conduit l'extraction, la caractérisation et le développement commercial.</p></article>
+    <article><span class="r">Encadrement scientifique</span><h3>Dr Ouazouaz Meryem</h3><p>Maître de conférences B en biochimie, Département de Biochimie, Université Badji Mokhtar – Annaba.</p></article>
+    <article><span class="r">Accompagnement</span><h3>Incubateur universitaire UBMA</h3><p>Structuration du modèle économique, maturation entrepreneuriale et démarches vers le label Startup.</p></article>
+  </div>
+</div></section>
+
+<style>
+.faq{background:var(--olive2)}
+.faq .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:800 19px Archivo,sans-serif;font-stretch:85%;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--olive);font-size:24px;line-height:1}details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--mute)}
+@media(max-width:860px){.faq .g{grid-template-columns:1fr}}
+</style>
+<section class="faq"><div class="wrap g">
+  <div><p class="k">Questions fréquentes</p><h2>Avant de formuler avec NéoCaro</h2></div>
+  <div>
+    <details><summary>Quelle différence avec la gomme de caroube E410 ?</summary><p>L'E410 est extraite de l'endosperme et sert surtout à épaissir. NéoCaro valorise l'extrait aqueux de la graine entière et réunit texture, activités antioxydante et antimicrobienne, et apport nutritionnel.</p></details>
+    <details><summary>Le procédé utilise-t-il des solvants ?</summary><p>Non. L'extraction se fait uniquement à l'eau, sous température et agitation contrôlées, puis l'extrait est séché par atomisation.</p></details>
+    <details><summary>Comment conserver la poudre ?</summary><p>Dans son sachet hermétique et opaque, dans un endroit sec, frais et à l'abri de la lumière directe.</p></details>
+    <details><summary>Quand le sachet grand public sera-t-il disponible ?</summary><p>Après la validation de l'innocuité et de l'étiquetage. Vous pouvez dès maintenant le réserver depuis le formulaire de commande.</p></details>
+    <details><summary>Peut-on tester avant d'acheter ?</summary><p>Oui. Les industriels reçoivent un échantillon gratuit pour l'essayer dans leurs formulations, avec un accompagnement au dosage.</p></details>
+  </div>
+</div></section>
+
+<style>
+footer{background:#1e1008;color:#d8c4aa;padding:56px 0 28px}
+footer .g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h3{color:#fff;font-size:18px;margin-bottom:10px}
+footer p{margin:4px 0;font-size:15px}footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+footer .c{border-top:1px solid #ffffff1f;margin-top:36px;padding-top:18px;font-size:13px;color:#a8917a}
+@media(max-width:700px){footer .g{grid-template-columns:1fr}}
+</style>
+<footer><div class="wrap">
+  <div class="g">
+    <div><a class="brand" href="#top" style="color:#fff"><img src="img/logo.jpg" alt="">NéoCaro</a><p style="margin-top:12px;max-width:42ch">Naturellement innovant, fonctionnellement performant. Poudre fonctionnelle à base de graines de caroube.</p></div>
+    <div><h3>Liens</h3><p><a href="#fonctions">Fonctions</a></p><p><a href="#labo">Résultats</a></p><p><a href="#formats">Formats et prix</a></p><p><a href="#commande">Commande</a></p></div>
+    <div><h3>Adresse</h3><p>Incubateur universitaire</p><p>Université Badji Mokhtar – Annaba</p><p>Faculté des Sciences, Département de Biochimie</p></div>
+  </div>
+  <p class="c">© 2026 NéoCaro · Projet startup UBMA · Ingrédient en cours de validation : allégations fondées sur des résultats préliminaires in vitro.</p>
+</div></footer>
+
+<script>
+{
+const P={kg:{n:'Sac sous vide 1 kg',p:3500,u:'sac(s)'},sachet:{n:'Sachet stand-up 50 g',p:350,u:'sachet(s)'},ech:{n:"Échantillon d'essai",p:0,u:'échantillon(s)'}};
+const q={kg:0,sachet:0,ech:0};
+const fmt=n=>n.toLocaleString('fr-FR').replace(/ /g,' ')+' DZD';
+const $=id=>document.getElementById(id);
+const bars=[['Staphylococcus aureus',23],['Pseudomonas aeruginosa',17],['E. coli',14]];
+$('bars').innerHTML=bars.map(([n,v])=>`<div class="bar"><em>${n}</em><div><i style="width:${v/25*100}%"></i></div><b>${v} mm</b></div>`).join('');
+function render(){
+  for(const k in q)$('q-'+k).textContent=q[k];
+  const ls=Object.keys(q).filter(k=>q[k]>0);
+  $('lines').innerHTML=ls.length?ls.map(k=>`<div class="row"><span>${q[k]} × ${P[k].n}</span><b>${P[k].p?fmt(q[k]*P[k].p):'Gratuit'}</b></div>`).join(''):'<div class="row"><span>Aucun article pour le moment</span></div>';
+  $('tot').textContent=fmt(ls.reduce((s,k)=>s+q[k]*P[k].p,0));
+}
+function set(k,d){q[k]=Math.max(0,Math.min(k==='ech'?1:999,q[k]+d));render()}
+document.querySelectorAll('[data-d]').forEach(b=>b.addEventListener('click',()=>set(b.dataset.d,+b.dataset.s)));
+document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()=>{set(b.dataset.add,1);$('commande').scrollIntoView()}));
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();let ok=true;
+  const chk=(c,id,m)=>{$(id).textContent=c?'':m;if(!c)ok=false};
+  chk(v('f-nom').length>1,'e-nom','Indiquez votre nom.');
+  chk(/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('f-mail')),'e-mail','Adresse e-mail invalide.');
+  chk(/^[0-9+\s]{9,}$/.test(v('f-tel')),'e-tel','Numéro de téléphone invalide.');
+  chk(q.kg+q.sachet+q.ech>0,'e-cart','Ajoutez au moins un article ou un échantillon.');
+  if(!ok)return;
+  const ls=Object.keys(q).filter(k=>q[k]>0).map(k=>`- ${q[k]} ${P[k].u} : ${P[k].n}${P[k].p?' ('+fmt(q[k]*P[k].p)+')':''}`);
+  $('recap').textContent=`Demande NéoCaro\nNom : ${v('f-nom')}\nEntreprise : ${v('f-ent')||'-'}\nActivité : ${v('f-type')}\nE-mail : ${v('f-mail')}\nTéléphone : ${v('f-tel')}\nWilaya : ${v('f-wil')||'-'}\nArticles :\n${ls.join('\n')}\nTotal HT indicatif : ${$('tot').textContent}\nMessage : ${v('f-msg')||'-'}`;
+  $('done').classList.add('on');$('done').scrollIntoView({block:'nearest'});
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('recap').textContent);$('cmsg').textContent='Copié.'}catch(_){$('cmsg').textContent='Copie impossible, sélectionnez le texte.'}});
+render();
+}
+</script>
+</body>
+</html>
